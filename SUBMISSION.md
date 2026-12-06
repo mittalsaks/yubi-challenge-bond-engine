@@ -1,7 +1,11 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine
+
 **Candidate Name:** Sakshi Mittal
+
 **Institution & Roll Identifier:** VIT Bhopal University | 23BCE11231
+
 **GitHub Repository Link:** https://github.com/mittalsaks/yubi-challenge-bond-engine
+
 **Target Commit Hash:** 5f7431c496caf315d12ff5af059987cc60df5f64
 
 ## 1. Problem Definition
@@ -16,7 +20,7 @@ A desk loads term sheets and quotes and gets a valuation per bond:
 
 **Trade-offs:** two engines (scalar `math.fsum` is the precision reference; NumPy must match it, max diff 5.7e-14). Cash is discounted on adjusted payment dates (correct timing, 3 cents per 100 on a weekend-coupon bond) with `discount_on=SCHEDULED` to opt out.
 
-## 3. User Interface Design 
+## 3. User Interface Design
 CLI (`schedule`, `price`, `zspread`, `demand`, `generate`), JSON output, typed Python API. CSV accepts common spellings; ambiguous values (coupon `7.5` vs `0.075`) are rejected. Non-business-day settlement warns (`--strict-settlement` rejects).
 
 ## 4. System Architecture & Technical Approach
